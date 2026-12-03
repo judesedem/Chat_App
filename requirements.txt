@@ -39,3 +39,4 @@ tzdata==2026.2
 ujson==5.12.1
 virtualenv==21.3.1
 zope.interface==8.4
+python-dotenv
